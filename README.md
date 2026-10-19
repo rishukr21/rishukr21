@@ -1,47 +1,34 @@
-<h1 align="center">Hi 👋, I'm Rishu Kumar</h1>
+readf
 
-<h3 align="center">
-B.Tech AI & ML Student @ BIT Mesra
-</h3>
+# Hi, I'm Rishu Kumar 👋
 
-<p align="center">
-  Interested in Software Engineering, DSA, AI/ML
-  and Full-Stack Development.
-</p>
+### B.Tech AI & ML Student @ BIT Mesra
 
-<h2>🛠️ Tech Stack</h2>
+I'm interested in Software Engineering, Data Structures & Algorithms,
+Artificial Intelligence, Machine Learning, and Full-Stack Development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,react,nodejs,express,mongodb,mysql,git,github,linux" />
-</p>
+## 🛠️ Tech Stack
 
-<h2>🎯 Currently Learning</h2>
+- C++
+- Python
+- JavaScript
+- React
+- Node.js
+- Git & GitHub
+
+## 🎯 Currently Learning
 
 - Data Structures & Algorithms
 - Machine Learning
 - Full-Stack Development
 - Competitive Programming
 
-<h2>📊 GitHub Stats</h2>
+## 🚀 Featured Projects
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=rishukr21&show_icons=true&theme=tokyonight" />
-</p>
+Coming soon...
 
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishukr21&theme=tokyonight" />
-</p>
+## 🤝 Connect With Me
 
-<h2>🤝 Connect With Me</h2>
-
-<p>
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> |
-  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> |
-  <a href="mailto:YOUR_EMAIL">Email</a>
-</p>
-
----
-
-<p align="center">
-  🚀 Always learning, building and improving.
-</p>
+- LinkedIn
+- GitHub
+- Email
