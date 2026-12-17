@@ -6,11 +6,11 @@
 I'm passionate about Software Engineering, Full-Stack Development,
 Data Structures & Algorithms, Artificial Intelligence and Machine Learning.
 
-- 🎓 Third-year B.Tech AI & ML student at BIT Mesra
-- 🌱 Currently learning MERN Stack Development
-- 💻 Practising Data Structures & Algorithms in C++
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 🚀 Interested in building real-world software projects
+- Third-year B.Tech AI & ML student at BIT Mesra
+- Currently learning MERN Stack Development
+- Practising Data Structures & Algorithms in C++
+- Exploring Artificial Intelligence & Machine Learning
+- Interested in building real-world software projects
 
 ## 🌐 Connect With Me
 
@@ -18,7 +18,7 @@ Data Structures & Algorithms, Artificial Intelligence and Machine Learning.
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishukumaragrawal2112@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishukr21)
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 
