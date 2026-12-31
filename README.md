@@ -3,14 +3,7 @@
 
 ### B.Tech AI & ML @ BIT Mesra | Aspiring Software Engineer
 
-I'm passionate about Software Engineering, Full-Stack Development,
-Data Structures & Algorithms, Artificial Intelligence and Machine Learning.
-
-- Third-year B.Tech AI & ML student at BIT Mesra
-- Currently learning MERN Stack Development
-- Practising Data Structures & Algorithms in C++
-- Exploring Artificial Intelligence & Machine Learning
-- Interested in building real-world software projects
+Third-year undergraduate passionate about Software Engineering, Data Structures & Algorithms, and building real-world applications. Building projects using Full-Stack Development technologies and currently exploring Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG).
 
 ## 🌐 Connect With Me
 
@@ -18,7 +11,7 @@ Data Structures & Algorithms, Artificial Intelligence and Machine Learning.
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishukumaragrawal2112@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishukr21)
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming Languages
 
@@ -62,24 +55,6 @@ Data Structures & Algorithms, Artificial Intelligence and Machine Learning.
 - Artificial Intelligence & Machine Learning
 
 ---
-
-<h1 align="center">📊 GitHub Statistics</h1>
-
-<p align="center">
-  <i>Building, learning, and contributing to technology.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rishukr21&label=PROFILE%20VIEWS&color=64748b&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/rishukr21?label=FOLLOWERS&style=flat-square&color=64748b" />
-</p>
-
-## 📈 GitHub Overview
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rishukr21&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishukr21&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-</p>
 
 ## 🔥 Contribution Streak
 
